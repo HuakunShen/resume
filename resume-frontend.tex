@@ -1,0 +1,109 @@
+\documentclass[]{resume-openfont}
+\usepackage[UTF8]{ctex}
+\usepackage{hyperref}
+\pagestyle{fancy}
+\resetHeaderAndFooter
+
+\newcommand{\resumeHeading}[4]{\runsubsection{\uppercase{#1}}\descript{ | #2}\hfill\location{#3 | #4}\fakeNewLine}
+\newcommand{\resumeHeadingShort}[2]{\runsubsection{\uppercase{#1}}\hfill\location{#2}\fakeNewLine}
+\newcommand{\educationHeading}[4]{\runsubsection{#1}\hspace*{\fill}  \location{#3 | #4}\\
+\descript{#2}\fakeNewLine}
+\newcommand{\projectHeading}[3]{\Project{#1}{#2}
+\descript{#3}\\}
+\newcommand{\projectHeadingWithDate}[4]{\Project{#1}{#2}
+\descript{#3 | #4}\\}
+\newcommand{\courseWork}[1]{\textbf{课程:} #1}
+\newcommand{\publishpaper}[1]{\textbf{发表论文: } #1}
+\newcommand{\teacherAssistant}[1]{\textbf{助教课程: } #1}
+
+\begin{document}
+
+\newcommand{\yourName}{沈桦昆}
+\newcommand{\yourWebsite}{https://huakunshen.com}
+\newcommand{\yourWebsiteLink}{https://huakunshen.com}
+\newcommand{\yourEmail}{huakun.shen@huakunshen.com}
+\newcommand{\githubUserName}{HuakunShen}
+\newcommand{\linkedInUserName}{huakun-shen}
+
+\begin{center}
+    \Huge \scshape \latoRegular{\yourName} \\ \vspace{1pt}
+    \small \href{mailto:\yourEmail}{\underline{\yourEmail}}  
+    $|$ \href{https://huakunshen.com}{\underline{个人网站}}\\
+    \href{https://www.linkedin.com/in/\linkedInUserName}{\underline{LinkedIn/\linkedInUserName}} $|$
+    \href{https://github.com/\githubUserName}{\underline{GitHub/\githubUserName}} $|$
+    \href{https://www.youtube.com/channel/UC1gJeFbvRcQXDC_C8nKetdA}{\underline{YouTube}} $|$ 
+    \href{https://brain.huakunshen.com}{\underline{技术博客}}
+\end{center}
+
+%--------------------------------------------------------------
+% 教育经历
+%--------------------------------------------------------------
+\section{教育经历}
+\educationHeading{多伦多大学}{计算机科学硕士（2022-2023）\\计算机科学与统计学荣誉理学士（2017-2022）}{加拿大·多伦多}{2017年9月 - 2023年11月}
+
+\publishpaper{Assessing Visually-Continuous Corruption Robustness of Neural Networks Relative to Human Performance，Huakun Shen 等，WACV 2025}\\
+\publishpaper{If a Human Can See It, So Should Your System: Reliability Requirements for Machine Vision Components，Huakun Shen 等，ICSE 2022}
+\sectionsep
+
+%--------------------------------------------------------------
+% 工作经历
+%--------------------------------------------------------------
+\section{工作经历}
+
+\resumeHeading{Bitlake Trading Systems}{全栈平台工程师}{深圳}{2025年1月 – 至今}
+\begin{bullets}
+    \item 负责自动化加密货币交易平台(Binance)的整体架构与交付，覆盖 Web、服务端与量化基础设施。
+    \item 基于 \textbf{Next.js/React/Tailwind} 构建实时交易仪表盘与策略控制台，使用 \textbf{lightweight-charts} 与 WebSocket 呈现 Binance 账户盈亏、风险与订单状态。
+    \item 设计用户管理与下单/风控工作流，将复杂策略配置抽象为可视化流程，支持多账户协同与回测验证。
+    \item 使用 \textbf{tRPC} 与 \textbf{Hono} 构建类型安全 API，结合 \textbf{Drizzle ORM}、\textbf{Sentry} 与 \textbf{OpenTelemetry} 打通实时数据流与可观测性。
+    \item 基于 \textbf{RabbitMQ} 事件总线设计分布式微服务架构，解耦策略引擎、风险监控与数据管线。
+\end{bullets}
+\sectionsep
+
+\resumeHeadingShort{独立开发者}{2024年4月 – 2024年12月}
+\begin{bullets}
+    \item 开源跨平台效率工具 \textbf{\href{https://docs.kunkun.sh}{Kunkun}}（Tauri, SvelteKit, TypeScript，GitHub 1k+ Stars），设计统一的 Web 与桌面交互体验。
+    % \item 使用 Python 编写 ETH/USDT 量化交易算法，并结合自动化执行系统部署策略。
+\end{bullets}
+\sectionsep
+
+\resumeHeading{Inossem Canada Inc.}{产品经理 / 软件工程师}{加拿大·多伦多}{2021年12月 – 2022年7月}
+\begin{bullets}
+    \item 协调设计师、工程师与客户交付企业级 Web 项目（含 Shopify 电商平台）。
+    \item 提供 Spring Cloud + Vue 技术架构咨询，并主导核心前端模块设计与实现。
+\end{bullets}
+\sectionsep
+
+\resumeHeading{英特尔公司（Intel Corporation）}{软件工程师实习生}{加拿大·多伦多}{2020年5月 – 2021年4月}
+\begin{bullets}
+    \item 优化 Quartus FPGA 设计软件的编译基础架构，提升编译频率并降低资源占用。
+    \item 搭建持续性能测试与回归分析工具链，定位运行时退化并推动修复。
+\end{bullets}
+\sectionsep
+
+\resumeHeading{YouTuber}{内容创作者}{加拿大·多伦多}{2019年6月 – 至今}
+\begin{bullets}
+    \item 运营技术 YouTube 频道（1k+ 订阅），分享Web及桌面全栈开发与工程实战内容。
+\end{bullets}
+\sectionsep
+
+%--------------------------------------------------------------
+% 项目
+%--------------------------------------------------------------
+% \section{项目}
+% \projectHeadingWithDate{Bitlake 实时交易控制台}{Next.js, React, Tailwind}{构建涵盖策略配置、风控监控与盈亏分析的实时 Web 界面}{2024}
+% \projectHeadingWithDate{Kunkun 跨平台效率工具}{SvelteKit, TypeScript, Tauri}{设计响应式 UI 与插件体系，支持桌面与 Web 多端协同}{2024}
+% \sectionsep
+
+%--------------------------------------------------------------
+% 技能
+%--------------------------------------------------------------
+\section{技能}
+\begin{skillList}
+    \singleItem{核心前端:}{React, Next.js, Tailwind CSS, tRPC, SvelteKit, lightweight-charts}\\
+    \singleItem{全栈与服务:}{TypeScript, Node.js, Bun, Hono, Drizzle ORM, GraphQL, Python, Go, Rust}\\
+    \singleItem{基础设施:}{AWS, Pulumi, Docker, ECS, PostgreSQL, QuestDB, Redis, CI/CD (GitHub Actions)}\\
+    \singleItem{其他:}{算法交易, 技术写作, 博客/视频内容创作}
+\end{skillList}
+
+\end{document}

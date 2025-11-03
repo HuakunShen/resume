@@ -1,0 +1,206 @@
+\documentclass[]{resume-openfont}
+\usepackage{hyperref}
+\pagestyle{fancy}
+\resetHeaderAndFooter
+
+%--------------------------------------------------------------
+% Convenience command - make it easy to fill template
+
+% Create job position command. Parameters: company, position, location, when
+\newcommand{\resumeHeading}[4]{\runsubsection{\uppercase{#1}}\descript{ | #2}\hfill\location{#3 | #4}\fakeNewLine}
+\newcommand{\resumeHeadingShort}[2]{\runsubsection{\uppercase{#1}}\hfill\location{#2}\fakeNewLine}
+
+% Create education heading. Parameters: Name, degree, location, when
+\newcommand{\educationHeading}[4]{\runsubsection{#1}\hspace*{\fill}  \location{#3 | #4}\\
+\descript{#2}\fakeNewLine}
+
+% Create project heading. Parameters: Name, link, Tech stack
+\newcommand{\projectHeading}[3]{\Project{#1}{#2}
+\descript{#3}\\}
+
+\newcommand{\projectHeadingWithDate}[4]{\Project{#1}{#2}
+\descript{#3 | #4}\\}
+
+% Parameters: courses
+\newcommand{\courseWork}[1]{\textbf{Coursework:} #1}
+\newcommand{\publishpaper}[1]{\textbf{Published Paper: } #1}
+
+% Parameters: courses
+\newcommand{\teacherAssistant}[1]{\textbf{Teacher Assistant (TA):} #1}
+ 
+%--------------------------------------------------------------
+\begin{document}
+
+%--------------------------------------------------------------
+%     Profile
+%--------------------------------------------------------------
+\newcommand{\yourName}{Huakun Shen}
+% How you want it to show up on the resume
+\newcommand{\yourWebsite}{https//huakunshen.com}
+% vs how you want it to show up. If it's the same you can just replace "\yourWebsiteLink" with "yourWebsite"
+\newcommand{\yourWebsiteLink}{https//huakunshen.com}
+\newcommand{\yourEmail}{huakun.shen@huakunshen.com}
+% \newcommand{\yourPhone}{1-514-572-2274}
+\newcommand{\githubUserName}{HuakunShen}
+\newcommand{\linkedInUserName}{huakun-shen}
+
+% An alternate profile section 
+% \alignProfileTable
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%     \ralewayBold{\href{\yourWebsiteLink}{\Large \yourName}} & 
+%     Email : \href{mailto:\yourEmail}{\yourEmail}
+%     \\
+%     \href{https://github.com/\githubUserName}{GitHub://\githubUserName} & 
+%     Mobile : \yourPhone
+%     \\
+%     \href{https://www.linkedin.com/in/\linkedInUserName}{LinkedIn://\linkedInUserName} & Website : \href{\yourWebsiteLink}{\yourWebsite}
+%     \\
+% \end{tabular*}
+
+\begin{center}
+    \Huge \scshape \latoRegular{\yourName} \\ \vspace{1pt}
+    \small \href{mailto:\yourEmail}{\underline{\yourEmail}}  
+    % $|$  \yourPhone 
+    % $|$ 
+    $|$ \href{https://huakunshen.com}{\underline{Personal Website}}\\
+    \href{https://www.linkedin.com/in/\linkedInUserName}{\underline{linkedIn/\linkedInUserName}} $|$
+    \href{https://github.com/\githubUserName}{\underline{github/\githubUserName}} $|$
+    \href{https://www.youtube.com/channel/UC1gJeFbvRcQXDC_C8nKetdA}{\underline{YouTube}} $|$ \href{https://brain.huakunshen.com}{\underline{Blog}}
+\end{center}
+
+%--------------------------------------------------------------
+%     Education
+%--------------------------------------------------------------
+\section{Education}
+% Put school first and degree second if your school is reputable
+\educationHeading{Honours Bachelor of Science in Computer Science and Statistics}{University of Toronto}{Toronto, ON}{Sep 2017 - Jun 2022}\\
+\educationHeading{Master of Science in Computer Science}{University of Toronto}{Toronto, ON}{Sep 2022 - Nov 2023}
+
+% \teacherAssistant{World Wide Web Information Systems Development}
+% \courseWork{Data Structures and Algorithms; Operating Systems;  Computer Security; Software Testing; Advanced Networking; Big Data Analytics}
+% \textbf{Paper Under Double-blind Review:} Paper submitted to ICLR (first author) on evaluating reliability of computer vision models \\
+\publishpaper{‘Assessing Visually-Continuous Corruption Robustness of Neural Networks Relative to Human Performance’, Huakun Shen, Boyue Caroline Hu, Krzysztof Czarnecki, Lina Marsso, Marsha Chechik (WACV 2025)}\\
+\publishpaper{‘If a Human Can See It, So Should Your System: Reliability Requirements for Machine Vision Components’, B. C. Hu, L. Marsso, K. Czarnecki, R. Salay, H. Shen, M. Chechik, the 44th International Conference on Software Engineering (ICSE 2022)}
+
+% Published Paper: 
+\sectionsep
+
+%--------------------------------------------------------------
+%     Experience
+%--------------------------------------------------------------
+\section{Work Experience}
+% \resumeHeading{HKU Business School}{Research Assistant/Solutions Architect}{Hong Kong}{Oct 2023 – Present}
+% \begin{bullets}
+%     \item Responsible for designing a back-testing framework, developing quantitative trading strategies and managing developers in the research team.
+% \end{bullets}
+% \sectionsep
+\resumeHeadingShort{Independent Developer}{April 2024 - Present}
+\begin{bullets}
+    \item Working on project \textbf{\href{https://docs.kunkun.sh}{Kunkun}}, and \textbf{\href{https://crosscopy.io}{CrossCopy}}, two open-source, cross-platform productivity applications.
+    \item Implementing quantitative trading algorithm to trade ETH and USDT using Python.
+    % \item Responsible for system/software design, CICD, software distribution, frontend implementation with React, Vue and Svelte, backend implementation using Rust, Golang and TypeScript.
+\end{bullets}
+\resumeHeading{Intel Corporation}{Software Engineer Intern}{Toronto, ON}{May 2020 - April 2021}
+\begin{bullets}
+    \item Developed and optimized Quartus (FPGA Design Software) software infrastructure, enhancing compiler frequency, minimizing RAM requirements, and cutting down processing time
+    \item Conducted daily performance evaluations and pre/post-update analysis of the compiler, identifying and addressing performance degradation on frequency, RAM usage, and runtime
+    \item Collaborated with other engineers to diagnose and resolve performance issues, ensuring high-quality product functionality
+    \item Created specialized data analysis tools for efficient and continuous monitoring of compiler performance
+
+
+
+    % \item Worked on software infrastructure for Quartus (FPGA Design Software), collected and analyzed performance data for monitoring product performance. Increased the frequency of the compiler, reduced its required RAM, reduced processing time, and improved overall quality of service
+    % \item Monitored compiler performance daily, reported degradation, and investigated sources of the degradation 
+    % \item Reported and monitored performance pre/post software updates based on log files and investigated the specific code affecting performance, focusing on frequency, RAM usage, and runtime 
+    % \item Collaborated with engineers to pinpoint and resolve sources of degradation, improving product performance
+    % \item Developed data analysis tools for monitoring compiler performance
+\end{bullets}
+\sectionsep
+
+
+% \resumeHeading{CrossCopy}{Founder of Startup}{Toronto, ON}{May 2023 – Present}
+% \begin{bullets}
+%     \item Established a software company and led a dedicated team in creating cross-platform productivity applications, with support on various platforms: web, desktop (Windows, MacOS, Linux), iOS, Android, CLI, browser extension.
+%     \item Prepared business plan, pitch deck and presentations for investors. 
+% \end{bullets}
+% \sectionsep
+
+\resumeHeading{University of Toronto}{Teaching Assistant}{Toronto, ON}{Sep 2022 – April 2023}
+\begin{bullets}
+    \item Tutored 3 Computer Science courses - \textbf{Software Design}, \textbf{Systems Programming} and \textbf{Programming on the Web} at the University of Toronto
+    \item Course contents include software design, Java, full stack development, Linux, system programming with C.
+\end{bullets}
+\sectionsep
+
+\resumeHeading{Inossem Canada Inc.}{Product Manager, Software Engineer}{Toronto, ON}{Dec 2021 – July 2022}
+\begin{bullets}
+    \item As a product manager, coordinated with designers, engineers and clients to develop corporate websites such as E-commerce on Shopify
+    \item As a consultant, provided advises for system design, integrating backend (Spring Cloud) and frontend (Vuejs)
+    \item As a software engineer, I led the development of a web app's frontend written in Vue.js
+    
+\end{bullets}
+\sectionsep
+
+% \resumeHeading{USERC (USRA)}{Research Assistant - CV \& ML}{Toronto, ON}{May 2021 – Sep 2021}
+% \begin{bullets}
+%     \item Worked with Professor Marsha Chechik
+%     \item Implemented Mechanical Turk experiment to measure human performance on image classification
+%     \item Worked on testing framework for testing robustness \& reliability of classification \& object detection models
+%     \item Participated in paper submission to ICSE 2022
+% \end{bullets}
+
+% \sectionsep
+
+\resumeHeading{YouTuber}{Content Creator}{Toronto, ON}{June 2019 – Present}
+\begin{bullets}
+    \item Running a tech \href{https://www.youtube.com/channel/UC1gJeFbvRcQXDC_C8nKetdA}{\underline{YouTube}} channel, and achieved 1000+ subscribers and 300,000+ views
+    \item Make software engineering tutorials and share personal projects
+    % \item Created tutorial videos on website front-end UI design, web development and Homelab, also videos sharing personal projects
+    % \item Built a personal website including 30+ personal projects in the field of web crawler, AI, Machine Learning, 3D printing, etc. Shared resources on the website including crawlers, cloud, artificial intelligence, machine learning, databases (e.g., SQL and NoSQL) and 3D printing
+
+\end{bullets}
+
+
+\sectionsep
+
+%--------------------------------------------------------------
+%     Projects
+%--------------------------------------------------------------
+\section{Projects}
+% \textbf{Kunkun}
+% \begin{bullets}
+%     \item An open-source, cross-platform, extensible app launcher similar to Raycast as an independent developer. 
+% \end{bullets}
+% \textbf{CrossCopy}
+% \begin{bullets}
+%     \item Led an dedicated team in developing cross-platform productivity tools designed to seamlessly integrate diverse ecosystems. The application will be available on web, desktop (Windows, MacOS, Linux), iOS, Android, CLI, and as browser extensions, bridging the gap between platforms for enhanced user experience.
+%     \item Prepared business plan, pitch deck and presentations for investors. 
+% \end{bullets}
+
+
+\sectionsep
+70+ personal projects listed on my website \underline{\href{https://huakunshen.com/projects}{\yourWebsite/projects}}, and blogs on \underline{\href{https://brain.huakunshen.com}{https://brain.huakunshen.com}}.\\
+% \projectHeading{OctoPrint Assistant}{https://github.com/HuakunShen/OctoPrint-Assistant}{Django, Siri}
+% A 3D Printer Voice Control system enable user to send command to 3D printer or get printing progress from printer with Siri. See \underline{\href{https://youtu.be/la8NJOQExg4}{YouTube Tutorial}}. Achieved by writting a middleware between Siri and OctoPrint API to translate OctoPrint data into English.\\
+
+% \sectionsep
+% \projectHeading{CrossCopy}{https://github.com/CrossCopy/CrossCopy}{}
+
+
+
+%--------------------------------------------------------------
+%     Skills
+%--------------------------------------------------------------
+\section{Skills}
+\begin{skillList}
+    \singleItem{Languages:}{TypeScript, JavaScript, Python, Rust, SQL, Golang, WASM, Java, C++, C}%
+%     {Databases:}{SQL, MongoDB, Redis}
+    \\
+    \singleItem{Development:}{System Design, React, Next, Vue, Svelte, Nuxt, GraphQL, Browser Extension, Flask, Django, CICD, Desktop Apps, Tauri}
+    \\
+    \singleItem{Technology:}{PyTorch, AWS, GCP, Docker, WebAssembly, GraphQL, \LaTeX, Nginx, Kafka, MongoDB, SQL, GitHub Action, Neo4j}
+    \\
+    \singleItem{Other Skills:}{Web Scrapying, Penetration Testing, Homelab, 3D Modeling, 3D Printing}
+\end{skillList}
+    
+\end{document}
