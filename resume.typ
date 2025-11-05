@@ -41,7 +41,7 @@
   #work-heading(
     "Full-stack Platform Engineer",
     "Bitlake Trading Systems",
-    "Shenzhen",
+    "Shenzhen, China",
     datetime(year:2024, month:1, day:1),
     "Present"
   )[
