@@ -33,6 +33,7 @@
     datetime(year: 2023, month: 11, day: 1)
   )[
     - *Published Papers:* WACV 2025 (Neural Network Robustness), ICSE 2022 (Machine Vision Reliability Requirements)
+    - *Published Paper:* 'If a Human Can See It, So Should Your System: Reliability Requirements for Machine Vision Components', B. C. Hu, L. Marsso, K. Czarnecki, R. Salay, H. Shen, M. Chechik, the 44th International Conference on Software Engineering (ICSE 2022)
   ]
 ]
 
