@@ -24,14 +24,14 @@
     datetime(year: 2020, month: 5, day: 1),
     datetime(year: 2021, month: 4, day: 1),
   )[
-    - Evaluated and optimized *Intel Quartus* across generated-design Fmax, compiler memory use, and compile time; automated regression triage across representative FPGA workloads.
+    - Compiled a benchmark suite of FPGA designs against every nightly *Intel Quartus* build, tracking generated-design Fmax, memory use, and compile time, and built the automation that traced regressions back to the responsible compiler changes.
   ]
 ]
 
 #custom-title("Projects")[
   #project-title("CrossCopy", "Cross-platform Device Collaboration Platform", repo: crosscopy-repo)
   - #crosscopy-positioning
-  - Designed the Rust/QUIC device fabric around identity, trust, authorization, sessions, and daemon-enforced services, using direct links first and relay fallback on restrictive networks.
+  - Designed the Rust/QUIC device fabric around identity, trust, authorization, sessions, and daemon-enforced services, ranking connection candidates by provenance so verified direct paths are tried first and relays last.
   - Separated cross-device data sync, secure file transfer, remote access, and shared keyboard and mouse control from transport selection; validated connection and recovery behavior with real-network end-to-end tests.
 
   #project-title("Kunkun", "Permissioned Agent and Plugin Platform", repo: kunkun-repo)
