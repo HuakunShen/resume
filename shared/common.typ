@@ -8,6 +8,25 @@
 
 #let language-skills = [*Languages:* TypeScript/JavaScript, Python, Rust, SQL, Go]
 
+#let kunkun-repo = "github.com/kunkunsh/kunkun"
+
+// CrossCopy is still private; a private repo renders as a 404 for anyone who
+// clicks it. Flip this to `true` on the day it goes public and all variants
+// pick up the link.
+#let crosscopy-public = false
+#let crosscopy-repo = if crosscopy-public { "github.com/CrossCopy/CrossCopy" } else { none }
+
+// Project title line. `repo` is rendered as visible text, not just an anchor,
+// so the URL survives printing and ATS text extraction. Omit it for
+// closed-source projects rather than linking a private repository.
+#let project-title(name, tagline, repo: none) = {
+  if repo == none {
+    [*#name* -- #tagline]
+  } else {
+    [*#link("https://" + repo)[#name]* -- #tagline #h(1fr) #link("https://" + repo)[#repo]]
+  }
+}
+
 #let kunkun-positioning = [
   Evolved Kunkun, an open-source app launcher with 1.3K+ GitHub stars, into an AI workflow and plugin platform for desktop and headless automation.
 ]
@@ -31,7 +50,7 @@
 #let education-full = [
   #education-heading(
     "University of Toronto", "Toronto, ON",
-    "Master of Science in Computer Science", "",
+    "Master of Science", "Computer Science",
     datetime(year: 2022, month: 9, day: 1),
     datetime(year: 2023, month: 11, day: 1),
   )[
@@ -41,7 +60,7 @@
 
   #education-heading(
     "University of Toronto", "Toronto, ON",
-    "Honours Bachelor of Science in Computer Science and Statistics", "",
+    "Honours Bachelor of Science", "Computer Science and Statistics",
     datetime(year: 2017, month: 9, day: 1),
     datetime(year: 2022, month: 6, day: 1),
   )[]
@@ -50,7 +69,7 @@
 #let education-compact = [
   #education-heading(
     "University of Toronto", "Toronto, ON",
-    "M.Sc. Computer Science", "",
+    "M.Sc.", "Computer Science",
     datetime(year: 2022, month: 9, day: 1),
     datetime(year: 2023, month: 11, day: 1),
   )[
@@ -58,7 +77,7 @@
   ]
   #education-heading(
     "University of Toronto", "Toronto, ON",
-    "Hon. B.Sc. Computer Science and Statistics", "",
+    "Hon. B.Sc.", "Computer Science and Statistics",
     datetime(year: 2017, month: 9, day: 1),
     datetime(year: 2022, month: 6, day: 1),
   )[]
